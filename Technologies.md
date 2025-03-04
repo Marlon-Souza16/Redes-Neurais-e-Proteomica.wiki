@@ -1,3 +1,17 @@
+# Redes Neurais e Proteômica: Aplicando IA na Descoberta de Tratamentos para o Câncer de Mama
+
+> [!NOTE]
+>
+> ## FAQ - Redes Neurais e Proteômica:
+>
+> [Onde está a documentação completa?](https://github.com/Marlon-Souza16/Redes-Neurais-e-Proteomica)
+>
+> [Quais tecnologias são usadas?]()
+>
+> [Onde está o roadmap do projeto?](https://github.com/users/Marlon-Souza16/projects/1)
+
+---
+
 # Stack Tecnológica
 
 - **Linguagens de Programação**:
