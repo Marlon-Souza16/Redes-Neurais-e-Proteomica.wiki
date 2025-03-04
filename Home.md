@@ -13,8 +13,6 @@
 >
 > ## FAQ - Redes Neurais e Proteômica:
 >
-> [O que é o software e para que serve?]()
->
 > [Onde está a documentação completa?]()
 >
 > [Quais tecnologias são usadas?]()
