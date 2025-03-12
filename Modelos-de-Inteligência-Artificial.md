@@ -1,7 +1,7 @@
-# Próximos Passos
+# Modelos de Inteligência Artificial
 
 Para definição dos próximos passos será necessário concluir passos anteriores, assim, sendo capaz de analisar os resultados obtidos e 
-decidir o melhor caminho para seguir.
+decidir o melhor caminho para seguir. -- Ajustar aquii --
 
 ## Criação de Modelo para diagnóstico de cancer de mama:
 
