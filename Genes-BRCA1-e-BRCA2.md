@@ -1,5 +1,3 @@
-# Genes BRCA1 e BRCA2
-
 <div align='justify'
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os genes BRCA1 e BRCA2 são conhecidos como genes supressores tumorais, responsáveis por proteger o organismo contra o desenvolvimento de tumores. Essas funções são exercidas principalmente por meio da produção de proteínas especializadas no reparo do DNA, garantindo a estabilidade do material genético. Ambas as proteínas desempenham papéis essenciais em diferentes etapas da resposta ao dano do DNA (DDR – DNA Damage Response).
