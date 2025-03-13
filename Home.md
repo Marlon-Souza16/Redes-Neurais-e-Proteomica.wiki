@@ -21,12 +21,17 @@
 >
 > [Requisitos do Projeto](https://github.com/Marlon-Souza16/Redes-Neurais-e-Proteomica/wiki/Requisitos-do-Projeto)
 >
-> [Próximos Passos](https://github.com/Marlon-Souza16/Redes-Neurais-e-Proteomica/wiki/Pr%C3%B3ximos-Passos)
+> [Modelos de IA](https://github.com/Marlon-Souza16/Redes-Neurais-e-Proteomica/wiki/Pr%C3%B3ximos-Passos)
+>
+> [BCRA1 e BCRA2]()
 >
 > [Testes de Software](https://github.com/Marlon-Souza16/Redes-Neurais-e-Proteomica/wiki/Testes-de-Software)
 
 
 # Resumo
+
+
+<div align='justify'
 
 &nbsp;&nbsp;&nbsp;&nbsp; O presente trabalho propõe o uso de ferramentas de Inteligência Artificial (IA), em especial redes neurais artificiais, para analisar combinações de proteínas e aminoácidos que possam contribuir para o desenvolvimento de novas estratégias terapêuticas no tratamento do câncer de mama. Fundamentado em bioquímica estrutural, química orgânica, proteômica e oncologia, o projeto explora os recentes avanços no mapeamento das estruturas proteicas, como os proporcionados pela AlphaFold — que, em 2020, utilizando IA, foi capaz de auxiliar na catalogação de pouco mais de 200 milhões de proteínas - Praticamente todo o reino animal -, em contraste às cerca de 150 mil identificadas até 2015 após seis décadas de pesquisa por meio de métodos convencionais. Tendo isso em vista, espera-se utilizar IA para analisar combinações de proteínas, e assim, contribuir para um tratamento mais eficaz, ampliando as perspectivas terapêuticas no combate ao câncer de mama.
 
@@ -37,6 +42,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;A base conceitual do projeto reside, em parte, nos resultados obtidos pela AlphaFold, que demonstrou o poder da IA na elucidação de estruturas proteicas. Até 2015, depois de mais de seis décadas de pesquisa, haviam sido catalogadas apenas cerca de 150 mil proteínas por métodos experimentais convencionais. Em 2020, graças aos avanços trazidos pela IA desenvolvida pela AlphaFold, foi possível catalogar mais de 200 milhões de proteínas, abrangendo quase todo o reino animal. Esses números evidenciam o potencial transformador das soluções computacionais na pesquisa biomédica.
  
 &nbsp;&nbsp;&nbsp;&nbsp;Assim, a presente proposta busca integrar conhecimentos de oncologia, proteômica e nutrição clínica avançada para desenvolver modelos preditivos capazes de sugerir novas estratégias terapêuticas ou complementares ao tratamento do câncer de mama. A relevância e a originalidade do projeto residem em explorar as possibilidades abertas pela IA para acelerar a identificação de proteínas e aminoácidos promissores, contribuindo para o desenvolvimento de tratamentos personalizados e mais eficazes na área oncológica.
+
+</div>
 
 ## 2. Descrição do Projeto
 
@@ -60,6 +67,7 @@
 - [AlphaFold](https://www.youtube.com/watch?v=P_fHJIYENdI&t=1217s)
 - [Dados Treinamento](http://archive.ics.uci.edu/)
 - [Dados Cancer de mama](http://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic)
+- [BRCA1 and BRCA2: different roles in a common pathway of genome protection](https://pmc.ncbi.nlm.nih.gov/articles/PMC4972490/)
 
 ## 4. Avaliações de Professores
 
