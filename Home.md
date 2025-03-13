@@ -23,7 +23,7 @@
 >
 > [Modelos de IA](https://github.com/Marlon-Souza16/Redes-Neurais-e-Proteomica/wiki/Pr%C3%B3ximos-Passos)
 >
-> [BCRA1 e BCRA2]()
+> [BCRA1 e BCRA2](https://github.com/Marlon-Souza16/Redes-Neurais-e-Proteomica/wiki/Medicina-Preventiva)
 >
 > [Testes de Software](https://github.com/Marlon-Souza16/Redes-Neurais-e-Proteomica/wiki/Testes-de-Software)
 
