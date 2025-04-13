@@ -59,3 +59,5 @@ O sistema deve poder ser implantado em diferentes infraestruturas (on-premises o
 
 **RNF09 – Explicabilidade do Modelo de IA**
 Sempre que possível, o sistema deve fornecer, junto ao resultado da inferência, indicadores que auxiliem na interpretação das decisões tomadas pelo modelo de IA, visando transparência em ambiente clínico.
+
+---
