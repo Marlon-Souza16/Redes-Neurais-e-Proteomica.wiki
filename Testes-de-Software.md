@@ -11,12 +11,10 @@
 
 Por exemplo, a matriz de confusão de um Modelo x é apresentada a seguir:
 
-![confusion_example](https://github.com/user-attachments/assets/9e5ac87b-a9f2-49a3-ac8d-51210b5d972f)
-
 
 <div align="center">
 
-
+![confusion_example](https://github.com/user-attachments/assets/9e5ac87b-a9f2-49a3-ac8d-51210b5d972f)
 
 
 </div>
