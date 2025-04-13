@@ -15,7 +15,7 @@ Por exemplo, a matriz de confusão de um Modelo x é apresentada a seguir:
 
 <div align="center">
 
-**----Exemplo matriz de confusão----**
+
 
 
 </div>
