@@ -6,7 +6,7 @@ Será uitlizado new4j para criação da base de grafos, e weaviate para base de 
 
 <div align="center">
 
-![db_structure](https://github.com/user-attachments/assets/06e2a29b-2dc7-43b6-9cd5-7a301ac9a54d)
+![db_structure](https://github.com/user-attachments/assets/cb0d6195-6ba6-444f-a3ce-1f9b752e68ed)
 
 </div>
 
