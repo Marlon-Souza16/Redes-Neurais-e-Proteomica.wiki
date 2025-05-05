@@ -47,6 +47,8 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;Além disso, o frontend contará com uma exibição de gráficos e relatórios. Permitindo uma análise mais rápida e confiável dos dados e auxiliando o médico na tomada de decisão.
 
+![5782af33-5bf4-4a49-9e92-475d502ba77d](https://github.com/user-attachments/assets/1e1292cb-10e8-4ea9-af71-7f33dd12ae28)
+
 ### Camada de Inteligencia Artificial (Núcleo do Sistema)
 
 &nbsp;&nbsp;&nbsp;&nbsp;A arquitetura de redes neurais artificiais será utilizada para garantir a análise exaustiva de variáveis clínicas e dados de exames permitindo a identificação e estratificação do câncer de mama. Ao integrar essas informações com dados avançados de proteômica — como presença, estrutura e interações de proteínas e aminoácidos específicos — o modelo de IA passa a ter capacidade de mapear padrões sutis que correlacionam determinados perfis bioquímicos à agressividade do câncer e às possíveis rotas terapêuticas.
