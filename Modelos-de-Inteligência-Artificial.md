@@ -29,5 +29,8 @@ Abaixo segue modelos de IA iniciais propostos para compor a aplicação
 
 - A AlphaFold fornece acesso aberto a base de dados com mais de 200 milhões de estruturas de proteínas (https://alphafold.ebi.ac.uk/)
 - A validação pode ser feita por docking molecular ?
+- Link para ncbi com pesquisa BRCA1 (https://www.ncbi.nlm.nih.gov/nuccore/?term=%22brca1%22+and+complete+sequence+and+homo+sapiens)
+- https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Get&RID=2CR6ARCC016
+- Gene completo (https://www.ncbi.nlm.nih.gov/nuccore/L78833.1)
 
 </div>
