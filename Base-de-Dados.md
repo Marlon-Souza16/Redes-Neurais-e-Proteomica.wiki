@@ -6,7 +6,51 @@ Será uitlizado new4j para criação da base de grafos, e weaviate para base de 
 
 <div align="center">
 
-![db_structure](https://github.com/user-attachments/assets/cb0d6195-6ba6-444f-a3ce-1f9b752e68ed)
+``` mermaid
+
+erDiagram
+    %% ------------- RELACIONAMENTOS -------------
+    CLINICA      ||--o{ MEDICO        : possui
+    MEDICO       |{--o{ PACIENTE      : atende
+    PACIENTE     ||--o{ EXAME         : realiza
+    EXAME        ||--|{ BASE_VETORIAL : "armazenado em"
+
+    %% ------------- ENTIDADES -------------
+    CLINICA {
+        int       idClinica   PK
+        string    nome
+        datetime  dataCriacao
+    }
+
+    MEDICO {
+        int       idMedico    PK
+        string    nome
+        string    CRM
+        datetime  dataCriacao
+    }
+
+    PACIENTE {
+        int       idPaciente  PK
+        string    nome
+        string    contato
+        date      dataNasc
+        datetime  dataCriacao
+    }
+
+    EXAME {
+        int       idExame     PK
+        datetime  dataCriacao
+    }
+
+    BASE_VETORIAL {
+        int       idPaciente  FK
+        int       idExame     FK
+        date      dataExame
+        blob      laudo
+        datetime  dataCriacao
+    }
+
+```
 
 </div>
 
