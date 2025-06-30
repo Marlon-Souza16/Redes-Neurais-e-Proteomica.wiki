@@ -91,6 +91,10 @@ flowchart LR
 
 ![c4_components](https://github.com/user-attachments/assets/2aa62475-1cfd-4b05-936e-807bf8e7bef8)
 
+## Diagrama de Casos de Uso:
+
+![use_cases](https://github.com/user-attachments/assets/9b59bd04-c400-428b-b2f2-7691db75e14f)
+
 ## Base de Dados:
 
 ``` mermaid
