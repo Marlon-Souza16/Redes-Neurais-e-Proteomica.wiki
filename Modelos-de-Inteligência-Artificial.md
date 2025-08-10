@@ -71,7 +71,7 @@ Essas variáveis são convertidas em valores numéricos ou categóricos e alimen
 Essa sequência é processada por modelos pré-treinados como **DNABERT** (para DNA) ou **ProtBERT/ESM** (para proteína).  
 O resultado é um vetor numérico de alta dimensão, por exemplo:
 
-[0.12, -0.85, 0.33, ...] # ~768 valores
+[0.12, -0.85, 0.33, ...]
 
 A partir disso o fluxo seria:
 
