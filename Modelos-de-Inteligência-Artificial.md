@@ -89,3 +89,7 @@ risco patogenico dessa mutação: 0.78 (probabilidade) -> Calculado a partir
 ### Explicação de modelos como o DNABERT:
 
 Recebe a sequencia em formato FASTA (A, C, G, T) processa a mesma  e retorna um vetor numérico que “captura” informações sobre forma, função e contexto biológico.
+
+#### Anotações:
+
+- Transformar `ReviewStatus` em valor númerico que representa confiança ? Pode ser interessante, se decidirt que sim vou utilizar uma escala de 0-100. Preciso ver como calcular essa confiança a partir do texto fornecido.
