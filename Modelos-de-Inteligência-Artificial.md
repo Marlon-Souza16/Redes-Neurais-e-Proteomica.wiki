@@ -34,3 +34,8 @@ Abaixo segue modelos de IA iniciais propostos para compor a aplicação
 - Gene completo (https://www.ncbi.nlm.nih.gov/nuccore/L78833.1)
 
 </div>
+
+## Modelo de Predição de Patogenicidade de Variantes Genéticas
+A proposta contempla o desenvolvimento de um modelo de Inteligência Artificial capaz de analisar variantes genéticas extraídas de bases públicas, como o ClinVar e o dbSNP, a partir de coordenadas genômicas, anotações clínicas e dados funcionais derivados de BRCA1 e BRCA2. Mesmo diante de lacunas informacionais — como a ausência de alelos de referência ou de variantes alternativas —, o sistema será projetado para integrar e enriquecer os dados por meio de consultas a genomas de referência (GRCh38) e mapeamento a domínios funcionais críticos, utilizando recursos providos por APIs do Ensembl e anotações estruturais do UniProt.
+
+O modelo, treinado com variantes rotuladas em categorias como patogênica, benigna e de significado incerto (VUS), empregará algoritmos de aprendizado supervisionado e calibrará suas previsões para oferecer não apenas uma classificação, mas também uma estimativa probabilística do potencial patogênico de cada mutação. Abordagens híbridas, combinando atributos tabulares com representações vetoriais derivadas de sequência, permitirão capturar padrões sutis entre posição, tipo de variante e função proteica.
