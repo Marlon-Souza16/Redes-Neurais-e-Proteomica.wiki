@@ -93,3 +93,4 @@ Recebe a sequencia em formato FASTA (A, C, G, T) processa a mesma  e retorna um 
 #### Anotações:
 
 - Transformar `ReviewStatus` em valor númerico que representa confiança ? Pode ser interessante, se decidirt que sim vou utilizar uma escala de 0-100. Preciso ver como calcular essa confiança a partir do texto fornecido.
+- Como eu poderia calcular a distância de onde a mutação ocorreu para domínios críticos do DNA
